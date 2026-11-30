@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bilingual personal CV of Nawaf Nasser Al-Huwail, Computer Science student at Shaqra University.">
+  <meta name="theme-color" content="#101827">
+  <title>Nawaf Nasser Al-Huwail | CV</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1220;--panel:#121d2e;--line:#26364c;--text:#edf3fb;--muted:#a9b8ca;--accent:#70d6c3;--accent2:#9db7ff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1a3150 0,transparent 38%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.7}
+    a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(100% - 36px,940px);margin:auto;padding:42px 0 60px}
+    .top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:30px}.brand{font-size:.88rem;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+    .controls{display:flex;gap:8px}.btn{border:1px solid var(--line);background:#172438;color:var(--text);padding:9px 14px;border-radius:999px;cursor:pointer;font:inherit;font-size:.9rem}.btn.active{background:var(--accent);color:#07151a;border-color:var(--accent);font-weight:700}
+    .hero,.section{background:rgba(18,29,46,.88);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,38px);box-shadow:0 18px 55px #0002}
+    .hero{position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:#70d6c315;right:-90px;top:-100px}
+    h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.15;margin:8px 0 10px;letter-spacing:-.04em}.role{font-size:1.1rem;color:var(--accent);margin:0 0 18px}.intro{max-width:700px;color:var(--muted);margin:0}
+    .links{display:flex;flex-wrap:wrap;gap:16px;margin-top:22px;font-size:.95rem}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.section h2{font-size:1.05rem;color:var(--accent);margin:0 0 18px;letter-spacing:.02em}.section p{margin:0;color:var(--muted)}.section ul{padding-inline-start:20px;margin:0;color:var(--muted)}.section li+li{margin-top:8px}.wide{grid-column:1/-1}.item-title{font-weight:700;color:var(--text);margin-bottom:3px}.sub{font-size:.93rem;color:var(--muted)}.pill-list{display:flex;flex-wrap:wrap;gap:9px}.pill{border:1px solid var(--line);background:#172438;color:#dbe7f5;border-radius:999px;padding:6px 12px;font-size:.9rem}
+    footer{text-align:center;color:#8294aa;font-size:.85rem;margin-top:26px}.ar{font-family:Tahoma,Arial,sans-serif}.ar .hero,.ar .section{text-align:right}.ar ul{padding-right:20px;padding-left:0}.ar .hero:after{right:auto;left:-90px}.ar .top{direction:rtl}.ar .links{direction:rtl}
+    @media(max-width:680px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}.wrap{width:min(100% - 24px,940px);padding-top:24px}.top{align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+  <main class="wrap" id="page">
+    <div class="top">
+      <div class="brand" data-en="PERSONAL CV" data-ar="السيرة الذاتية">PERSONAL CV</div>
+      <div class="controls" aria-label="Language">
+        <button class="btn active" id="enBtn" type="button">English</button>
+        <button class="btn" id="arBtn" type="button">العربية</button>
+      </div>
+    </div>
+
+    <header class="hero">
+      <div class="brand" data-en="Hello, I'm" data-ar="مرحباً، أنا">Hello, I'm</div>
+      <h1 data-en="Nawaf Nasser Al-Huwail" data-ar="نواف ناصر الحويل">Nawaf Nasser Al-Huwail</h1>
+      <p class="role" data-en="Computer Science Student" data-ar="طالب علوم حاسب">Computer Science Student</p>
+      <p class="intro" data-en="A Computer Science student at Shaqra University with an interest in Artificial Intelligence, software development, and technology. Currently building my knowledge and practical skills through university studies and continuous learning." data-ar="طالب علوم حاسب في جامعة شقراء، مهتم بالذكاء الاصطناعي وتطوير البرمجيات والتقنية. أعمل حالياً على تطوير معرفتي ومهاراتي العملية من خلال الدراسة الجامعية والتعلم المستمر.">A Computer Science student at Shaqra University with an interest in Artificial Intelligence, software development, and technology. Currently building my knowledge and practical skills through university studies and continuous learning.</p>
+      <div class="links">
+        <a href="https://github.com/Nawaf229" target="_blank" rel="noreferrer">GitHub ↗</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <section class="section">
+        <h2 data-en="Education" data-ar="التعليم">Education</h2>
+        <div class="item-title" data-en="Shaqra University" data-ar="جامعة شقراء">Shaqra University</div>
+        <p data-en="Bachelor's Degree in Computer Science" data-ar="بكالوريوس علوم الحاسب">Bachelor's Degree in Computer Science</p>
+        <div class="sub" data-en="Current academic level: Level 5" data-ar="المستوى الدراسي الحالي: المستوى الخامس">Current academic level: Level 5</div>
+      </section>
+
+      <section class="section">
+        <h2 data-en="Career Objective" data-ar="الهدف المهني">Career Objective</h2>
+        <p data-en="Seeking opportunities to learn, gain practical experience, and contribute to technology projects while developing my skills in computer science and artificial intelligence." data-ar="أسعى إلى الحصول على فرص للتعلم واكتساب الخبرة العملية والمساهمة في المشاريع التقنية، مع تطوير مهاراتي في علوم الحاسب والذكاء الاصطناعي.">Seeking opportunities to learn, gain practical experience, and contribute to technology projects while developing my skills in computer science and artificial intelligence.</p>
+      </section>
+
+      <section class="section">
+        <h2 data-en="Areas of Interest" data-ar="مجالات الاهتمام">Areas of Interest</h2>
+        <div class="pill-list">
+          <span class="pill" data-en="Artificial Intelligence" data-ar="الذكاء الاصطناعي">Artificial Intelligence</span>
+          <span class="pill" data-en="Software Development" data-ar="تطوير البرمجيات">Software Development</span>
+          <span class="pill" data-en="Computer Science" data-ar="علوم الحاسب">Computer Science</span>
+          <span class="pill" data-en="Engineering & Technology" data-ar="الهندسة والتقنية">Engineering & Technology</span>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 data-en="Learning & Development" data-ar="التعلم والتطوير">Learning & Development</h2>
+        <ul>
+          <li data-en="University coursework related to Artificial Intelligence." data-ar="مقررات جامعية مرتبطة بالذكاء الاصطناعي.">University coursework related to Artificial Intelligence.</li>
+          <li data-en="Engineering-related coursework and technical learning." data-ar="مقررات مرتبطة بالهندسة والتعلم التقني.">Engineering-related coursework and technical learning.</li>
+          <li data-en="Continuous self-learning and skill development." data-ar="التعلم الذاتي المستمر وتطوير المهارات.">Continuous self-learning and skill development.</li>
+        </ul>
+      </section>
+    </div>
+    <footer data-en="Thank you for visiting my CV." data-ar="شكراً لزيارتكم سيرتي الذاتية.">Thank you for visiting my CV.</footer>
+  </main>
+  <script>
+    const page=document.getElementById('page'), enBtn=document.getElementById('enBtn'), arBtn=document.getElementById('arBtn');
+    function setLanguage(lang){
+      const ar=lang==='ar'; document.documentElement.lang=lang; document.documentElement.dir=ar?'rtl':'ltr';
+      page.classList.toggle('ar',ar);
+      document.querySelectorAll('[data-en]').forEach(el=>{el.textContent=el.dataset[lang]});
+      enBtn.classList.toggle('active',!ar); arBtn.classList.toggle('active',ar);
+    }
+    enBtn.addEventListener('click',()=>setLanguage('en'));
+    arBtn.addEventListener('click',()=>setLanguage('ar'));
+  </script>
+</body>
+</html>
